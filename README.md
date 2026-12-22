@@ -12,3 +12,6 @@
 
 YouTube : https://www.youtube.com/playlist?list=PLBwCzlTmy8RygNcc1zhBBMEN2EsLXnyUQ
 
+## 개발 노트
+
+[개발 노트](https://app.notion.com/p/301ee171c3b880dc9842e2fd6030d32a)
